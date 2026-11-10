@@ -110,7 +110,7 @@ val generateLastfmLoginPage = tasks.register<GenerateLastfmLoginPage>("generateL
 spotubePlugin {
     name = "LastFM"
     version = "0.1.0"
-    apiVersion = "0.0.1"
+    apiVersion = "0.1.0"
     description = "LastFM scrobbling for Spotube"
     author = "Spotube Team"
     capabilities = listOf(
@@ -121,6 +121,9 @@ spotubePlugin {
     abilities = listOf(
         PluginAbility.SCROBBLE,
     )
+    // The WebView only shows the plugin's own login page (navigateToHTML), where scripts are
+    // always allowed, and never reads cookies, so no site's cookies or pages need access.
+    cookieDomains = emptyList()
     license = "AGPL-3.0-or-later"
     contact = "team.spotube@proton.me"
     repository = "https://github.com/team-spotube/spotube-plugin-lastfm"
