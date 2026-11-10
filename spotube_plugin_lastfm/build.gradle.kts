@@ -109,7 +109,7 @@ val generateLastfmLoginPage = tasks.register<GenerateLastfmLoginPage>("generateL
 
 spotubePlugin {
     name = "LastFM"
-    version = "0.1.0"
+    version = "0.2.0"
     apiVersion = "0.1.0"
     description = "LastFM scrobbling for Spotube"
     author = "Spotube Team"
